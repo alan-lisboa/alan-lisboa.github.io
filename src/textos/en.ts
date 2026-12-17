@@ -1,0 +1,123 @@
+import type { Textos } from "./pt";
+
+export const en: Textos = {
+  codigo: "en",
+  seo: {
+    inicio: {
+      titulo: "Alan Lisboa | AI solutions and consulting",
+      descricao: "Alan Lisboa builds solutions and offers consulting for anyone who wants to solve real problems with artificial intelligence.",
+    },
+    perfil: {
+      titulo: "Profile | Alan Lisboa",
+      descricao: "AI results, current work and career of Alan Lisboa, a software engineer specialized in business management and healthcare systems.",
+    },
+  },
+  pular: "Skip to content",
+  menu: { rotulo: "Main", ia: "AI", frentes: "Work", solucoes: "Solutions", perfil: "Profile", contato: "Contact" },
+  tema: "Switch between light and dark theme",
+  trocarIdioma: { sigla: "PT", rotulo: "Ler em português" },
+  abertura: {
+    titulo: "I bring AI into everyday life at work and at home",
+    texto: "I'm Alan Lisboa. I build solutions and offer consulting for anyone who wants to solve real problems with artificial intelligence.",
+    falar: "Get in touch",
+    solucoes: "See solutions",
+    retrato: "Portrait of Alan Lisboa",
+  },
+  ia: {
+    titulo: "AI is where I work the most today",
+    paragrafos: [
+      "I use artificial intelligence every day to review code, automate tests, organize requests and modernize old systems.",
+      "I spent more than 30 years building management and healthcare systems. That helps me see where AI solves a problem and where it only gets in the way.",
+    ],
+    resultados: "See results on my profile",
+    usos: [
+      { titulo: "Take repetitive work away", texto: "Tasks that cost your team hours start running on their own, with someone checking the result." },
+      { titulo: "Renew old systems", texto: "AI speeds up reading and migrating what already exists, with care for your business rules." },
+      { titulo: "Know where to start", texto: "In consulting, we look at your routine and choose the first problem worth solving." },
+    ],
+  },
+  frentes: {
+    titulo: "Three lines of work",
+    link: "See my career",
+    labs: { texto: "The company I created for individual projects, AI work and consulting.", botao: "Hire Lisboa Labs" },
+    pixeon: { papel: "Where I work", texto: "I develop healthcare solutions and bring AI into day-to-day software development." },
+    q3: { papel: "Where I'm a partner", texto: "A company focused on ERP solutions." },
+  },
+  solucoes: {
+    titulo: "Solutions",
+    conhecer: "Visit",
+    fechado: "Not open to the public yet",
+    sobConsulta: "Available on request",
+    aperto: "An app to take care of your everyday tasks, all in one place.",
+    rotina: {
+      financas: "Finances", veiculos: "Vehicles", compras: "Shopping list", remedios: "Medicines",
+      tarefas: "To-dos", escola: "School", casa: "Home",
+    },
+    rotinaMais: "and whatever else your day needs",
+    cartoes: {
+      madruga: { texto: "A small ERP for service providers, with clients, services and billing in one place.", tecnologia: "" },
+      bulb: { texto: "A report builder that started inside another project and became a tool of its own.", tecnologia: "" },
+      eventos: { texto: "Event admission control: sales on Android and back office on the web.", tecnologia: "ReactJS, with Supabase as BaaS" },
+      freshpos: { texto: "A point of sale with a minimalist design for small shops.", tecnologia: "" },
+    },
+  },
+  contato: {
+    titulo: "Tell me what you need",
+    texto: "Pick the options and your message is ready. If you prefer, write straight to my email.",
+    quero: "I want",
+    para: "For",
+    pedidos: [
+      { rotulo: "To use AI", frase: "I want to use AI" },
+      { rotulo: "To build a solution", frase: "I want to build a solution" },
+      { rotulo: "To renew a system", frase: "I want to renew an old system" },
+      { rotulo: "Consulting", frase: "I need consulting" },
+    ],
+    destinos: [
+      { rotulo: "My company", frase: "for my company" },
+      { rotulo: "My team", frase: "for my team" },
+      { rotulo: "My own project", frase: "for a project of my own" },
+    ],
+    mensagem: (pedido, destino) => `Hi, Alan! ${pedido} ${destino}. Can we talk?`,
+    mensagemProduto: (produto) => `Hi, Alan! I'd like to know more about ${produto}. Can we talk?`,
+    assunto: "Let's talk",
+    assuntoProduto: (produto) => `About ${produto}`,
+    enviar: "Send by email",
+  },
+  perfil: {
+    titulo: "Software engineer, now focused on AI",
+    paragrafos: [
+      "I started in support and ERP development for small and mid-sized businesses. Later I coordinated large-scale products, co-founded a company and moved into healthcare, working on laboratory and imaging systems.",
+      "Today I apply AI with agents, language models and integrations, on a platform that serves around 2 million patients and 9 million lab exams a year.",
+    ],
+    linkedin: "View on LinkedIn",
+    resultadosTitulo: "What AI has already solved",
+    resultados: [
+      { numero: "1.5 months", texto: "to migrate an old system, in a project estimated at 11 to 12 months" },
+      { numero: "1 day", texto: "for a backlog analysis that used to take a week" },
+      { numero: "11", texto: "AI features in production" },
+      { numero: "12", texto: "automated processes, with 30% less manual work" },
+    ],
+    resultadosNota: "Results from my work at Pixeon.",
+    trajetoriaTitulo: "Career",
+    trajetoria: [
+      { periodo: "2026 to present", empresa: "Lisboa Labs", papel: "Founder", texto: "Individual projects, AI work and consulting." },
+      { periodo: "2021 to present", empresa: "Pixeon", papel: "Senior Software Engineer", texto: "Technical reference for laboratory systems, mentoring a team of 25 people. I lead the internal initiative for AI in software development." },
+      { periodo: "2017 to present", empresa: "Q3 Tecnologia", papel: "Partner and co-founder", texto: "I designed the architecture of Qubo, an ERP, POS and delivery platform used by more than 100 businesses. Full time until 2020." },
+      { periodo: "2020", empresa: "Shift", papel: "Senior Software Developer", texto: "Medical systems used by more than 200 healthcare facilities, and technical leadership of a team of 7." },
+      { periodo: "2012 to 2017", empresa: "Wolters Kluwer", papel: "Software Development Coordinator", texto: "I took part in creating a new ERP, worked on user experience and coordinated a team of 8." },
+      { periodo: "2008 to 2012", empresa: "Conemp Sistemas", papel: "Project lead", texto: "An ERP used by more than 400 clients, including the creation of its production modules." },
+    ],
+    formacaoTitulo: "Education",
+    formacao: "Bachelor's degree in Information Systems, UNIESP, 2001 to 2005.",
+    certificacoesTitulo: "AI certifications",
+    certificacoes: [
+      "Claude Code in Action, Anthropic",
+      "Model Context Protocol: Advanced Topics, Anthropic",
+      "Introduction to Agent Skills, Anthropic",
+      "Claude Platform 101, Anthropic",
+      "AI Agents with n8n (in Portuguese), Rocketseat",
+    ],
+    idiomasTitulo: "Languages",
+    idiomas: "Native Portuguese and intermediate English.",
+  },
+};

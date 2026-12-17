@@ -1,29 +1,15 @@
+import { lerRota } from "./config";
+import Inicio from "./paginas/Inicio";
+import Perfil from "./paginas/Perfil";
+import { en } from "./textos/en";
+import { pt } from "./textos/pt";
 
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Index from "./pages/Index";
-import NotFound from "./pages/NotFound";
-import "./i18n/config";
+const textos = { pt, en };
 
-const queryClient = new QueryClient();
-
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
-);
+const App = ({ caminho }: { caminho: string }) => {
+  const { idioma, pagina } = lerRota(caminho);
+  const Pagina = pagina === "perfil" ? Perfil : Inicio;
+  return <Pagina t={textos[idioma]} idioma={idioma} />;
+};
 
 export default App;

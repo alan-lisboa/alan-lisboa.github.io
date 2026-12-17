@@ -1,0 +1,123 @@
+export const pt = {
+  codigo: "pt-BR",
+  seo: {
+    inicio: {
+      titulo: "Alan Lisboa | Soluções e consultoria em IA",
+      descricao: "Alan Lisboa cria soluções e dá consultoria para quem quer resolver problemas reais com inteligência artificial.",
+    },
+    perfil: {
+      titulo: "Perfil | Alan Lisboa",
+      descricao: "Resultados com IA, frentes de trabalho e trajetória de Alan Lisboa, engenheiro de software especializado em gestão e saúde.",
+    },
+  },
+  pular: "Pular para o conteúdo",
+  menu: { rotulo: "Principal", ia: "IA", frentes: "Frentes", solucoes: "Soluções", perfil: "Perfil", contato: "Contato" },
+  tema: "Alternar entre tema claro e escuro",
+  trocarIdioma: { sigla: "EN", rotulo: "Read in English" },
+  abertura: {
+    titulo: "Levo a IA para a rotina de empresas e pessoas",
+    texto: "Sou Alan Lisboa. Crio soluções e dou consultoria para quem quer resolver problemas reais com inteligência artificial.",
+    falar: "Falar comigo",
+    solucoes: "Ver soluções",
+    retrato: "Retrato de Alan Lisboa",
+  },
+  ia: {
+    titulo: "IA é onde eu mais trabalho hoje",
+    paragrafos: [
+      "Uso inteligência artificial todos os dias para revisar código, automatizar testes, organizar demandas e modernizar sistemas antigos.",
+      "Venho de mais de 30 anos criando sistemas de gestão e de saúde. Isso me ajuda a ver onde a IA resolve e onde ela só complica.",
+    ],
+    resultados: "Ver resultados no meu perfil",
+    usos: [
+      { titulo: "Tirar o repetitivo do caminho", texto: "Tarefas que tomam horas da equipe passam a rodar sozinhas, com alguém conferindo." },
+      { titulo: "Renovar sistemas antigos", texto: "A IA acelera a leitura e a migração do que já existe, com atenção às regras do negócio." },
+      { titulo: "Saber por onde começar", texto: "Na consultoria, olhamos a sua rotina e escolhemos o primeiro problema que vale resolver." },
+    ],
+  },
+  frentes: {
+    titulo: "Três frentes de trabalho",
+    link: "Conhecer minha trajetória",
+    labs: { texto: "A empresa que criei para projetos individuais, frentes de IA e consultoria.", botao: "Contratar a Lisboa Labs" },
+    pixeon: { papel: "Onde eu trabalho", texto: "Desenvolvo soluções para a área da saúde e levo IA para o dia a dia do desenvolvimento." },
+    q3: { papel: "Onde eu sou sócio", texto: "Empresa focada em soluções de ERP." },
+  },
+  solucoes: {
+    titulo: "Soluções",
+    conhecer: "Conhecer o",
+    fechado: "Ainda não aberto ao público",
+    sobConsulta: "Sob consulta",
+    aperto: "Um aplicativo para cuidar das atividades da rotina, todas no mesmo lugar.",
+    rotina: {
+      financas: "Finanças", veiculos: "Veículos", compras: "Lista de compras", remedios: "Remédios",
+      tarefas: "Tarefas", escola: "Escola", casa: "Casa",
+    },
+    rotinaMais: "e o que mais a rotina pedir",
+    cartoes: {
+      madruga: { texto: "Mini-ERP para quem presta serviço, com clientes, serviços e faturamento no mesmo lugar.", tecnologia: "" },
+      bulb: { texto: "Gerador de relatórios que nasceu dentro de outro projeto e virou ferramenta própria.", tecnologia: "" },
+      eventos: { texto: "Controle de entradas em eventos: venda no Android e retaguarda na web.", tecnologia: "ReactJS, com Supabase como BaaS" },
+      freshpos: { texto: "Ponto de venda de desenho minimalista para pequenos comércios.", tecnologia: "" },
+    },
+  },
+  contato: {
+    titulo: "Conte o que você precisa",
+    texto: "Escolha as opções e a mensagem sai pronta. Se preferir, escreva direto para o meu e-mail.",
+    quero: "Quero",
+    para: "Para",
+    pedidos: [
+      { rotulo: "Usar IA", frase: "quero usar IA" },
+      { rotulo: "Criar uma solução", frase: "quero criar uma solução" },
+      { rotulo: "Renovar um sistema", frase: "quero renovar um sistema antigo" },
+      { rotulo: "Consultoria", frase: "preciso de consultoria" },
+    ],
+    destinos: [
+      { rotulo: "Minha empresa", frase: "na minha empresa" },
+      { rotulo: "Minha equipe", frase: "com a minha equipe" },
+      { rotulo: "Um projeto meu", frase: "em um projeto meu" },
+    ],
+    mensagem: (pedido: string, destino: string) => `Oi, Alan! Eu ${pedido} ${destino}. Podemos conversar?`,
+    mensagemProduto: (produto: string) => `Oi, Alan! Quero saber mais sobre o ${produto}. Podemos conversar?`,
+    assunto: "Vamos conversar",
+    assuntoProduto: (produto: string) => `Sobre o ${produto}`,
+    enviar: "Enviar por e-mail",
+  },
+  perfil: {
+    titulo: "Engenheiro de software, hoje com foco em IA",
+    paragrafos: [
+      "Comecei no suporte e no desenvolvimento de ERPs para pequenas e médias empresas. Depois coordenei produtos de grande porte, ajudei a fundar uma empresa e cheguei à saúde, em sistemas de laboratório e de imagem.",
+      "Hoje aplico IA com agentes, modelos de linguagem e integrações, em uma plataforma que atende cerca de 2 milhões de pacientes e 9 milhões de exames por ano.",
+    ],
+    linkedin: "Ver no LinkedIn",
+    resultadosTitulo: "O que a IA já resolveu",
+    resultados: [
+      { numero: "1,5 mês", texto: "para migrar um sistema antigo, em um projeto estimado em 11 a 12 meses" },
+      { numero: "1 dia", texto: "para uma análise de backlog que levava uma semana" },
+      { numero: "11", texto: "recursos de IA em produção" },
+      { numero: "12", texto: "processos automatizados, com 30% menos trabalho manual" },
+    ],
+    resultadosNota: "Resultados do meu trabalho na Pixeon.",
+    trajetoriaTitulo: "Trajetória",
+    trajetoria: [
+      { periodo: "2026 até hoje", empresa: "Lisboa Labs", papel: "Fundador", texto: "Projetos individuais, frentes de IA e consultoria." },
+      { periodo: "2021 até hoje", empresa: "Pixeon", papel: "Engenheiro de software sênior", texto: "Referência técnica em sistemas para laboratórios, com mentoria de um time de 25 pessoas. Conduzo a iniciativa interna de IA no desenvolvimento." },
+      { periodo: "2017 até hoje", empresa: "Q3 Tecnologia", papel: "Sócio e cofundador", texto: "Criei a arquitetura do Qubo, plataforma de ERP, PDV e delivery usada por mais de 100 estabelecimentos. Dedicação integral até 2020." },
+      { periodo: "2020", empresa: "Shift", papel: "Desenvolvedor sênior", texto: "Sistemas médicos usados por mais de 200 unidades de saúde e liderança técnica de um time de 7 pessoas." },
+      { periodo: "2012 a 2017", empresa: "Wolters Kluwer", papel: "Coordenador de desenvolvimento", texto: "Participei da criação de um novo ERP, cuidei da experiência do usuário e coordenei um time de 8 pessoas." },
+      { periodo: "2008 a 2012", empresa: "Conemp Sistemas", papel: "Líder de projeto", texto: "ERP usado por mais de 400 clientes, com a criação dos módulos de produção." },
+    ],
+    formacaoTitulo: "Formação",
+    formacao: "Bacharel em Sistemas de Informação pela UNIESP, de 2001 a 2005.",
+    certificacoesTitulo: "Certificações em IA",
+    certificacoes: [
+      "Claude Code in Action, Anthropic",
+      "Model Context Protocol: Advanced Topics, Anthropic",
+      "Introduction to Agent Skills, Anthropic",
+      "Claude Platform 101, Anthropic",
+      "Agentes de IA com n8n na prática, Rocketseat",
+    ],
+    idiomasTitulo: "Idiomas",
+    idiomas: "Português nativo e inglês intermediário.",
+  },
+};
+
+export type Textos = typeof pt;
