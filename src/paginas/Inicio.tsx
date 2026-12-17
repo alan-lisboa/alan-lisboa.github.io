@@ -111,8 +111,12 @@ const Inicio = ({ t, idioma }: { t: Textos; idioma: Idioma }) => {
                   <h3>{p.nome}</h3>
                   <p>{texto}</p>
                   {tecnologia && <span className="discreto">{tecnologia}</span>}
-                  {p.fechado && <span className="discreto">{t.solucoes.fechado}</span>}
-                  {p.mostrarLink && <a className="link" href={p.link} {...fora}>{t.solucoes.conhecer} {p.nome}</a>}
+                  {(p.mostrarLink || p.fechado) && (
+                    <div className="cartao-acao">
+                      {p.mostrarLink && <a className="botao" href={p.link} {...fora}>{t.solucoes.conhecer} {p.nome}</a>}
+                      {p.fechado && <span className="discreto">{t.solucoes.fechado}</span>}
+                    </div>
+                  )}
                   {p.sobConsulta && (
                     <a className="link" href="#contato" onClick={() => setProduto(p.nome)} aria-label={`${t.solucoes.sobConsulta}: ${p.nome}`}>
                       {t.solucoes.sobConsulta}

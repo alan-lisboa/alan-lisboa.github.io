@@ -18,7 +18,7 @@ Depois do build, faça o commit incluindo a pasta `docs`.
 - `src/config.ts`: links, endereços das páginas e situação de cada produto
 - `src/estilos.css`: cores dos temas claro e escuro, no topo do arquivo
 
-Quando a landing page do Madruga estiver no ar, mude `mostrarLink` para `true` em `src/config.ts`.
+Em `src/config.ts`, `mostrarLink` controla o botão "Conhecer" de cada produto e `fechado`, o aviso "Ainda não aberto ao público".
 
 ## Páginas
 

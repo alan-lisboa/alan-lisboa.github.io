@@ -18,8 +18,7 @@ interface Produto {
 
 export const produtos: Record<IdProduto, Produto> = {
   aperto: { nome: "Aperto", link: "https://aperto.com.br", mostrarLink: true, fechado: true },
-  // mude mostrarLink para true quando a landing page do Madruga estiver no ar
-  madruga: { nome: "Madruga", link: "https://madruga.website", mostrarLink: false, fechado: true },
+  madruga: { nome: "Madruga", link: "https://madruga.website", mostrarLink: true, fechado: true },
   bulb: { nome: "BULB Reports", sobConsulta: true },
   eventos: { nome: "Eventos", sobConsulta: true },
   freshpos: { nome: "Fresh POS", sobConsulta: true },
