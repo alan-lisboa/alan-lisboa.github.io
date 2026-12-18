@@ -47,7 +47,6 @@ const Moldura = ({ t, idioma, pagina, produto = null, limparProduto = () => {}, 
         <div className="faixa rodape">
           <Contato t={t.contato} idioma={idioma} produto={produto} limparProduto={limparProduto} />
           <div className="assinatura">
-            <span>São José do Rio Preto, SP</span>
             <div>
               <a className="link" href={links.linkedin} {...fora}>LinkedIn</a>
               <a className="link" href={links.github} {...fora}>GitHub</a>
