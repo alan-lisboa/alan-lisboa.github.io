@@ -8,8 +8,8 @@ export const links = {
 
 // Botão de WhatsApp: aparece só com os dois campos preenchidos. Ver worker/README.md.
 export const whatsapp = {
-  servico: "", // endereço do Cloudflare Worker, ex.: https://alanlisboa-whatsapp.SEU-USUARIO.workers.dev
-  chaveSite: "", // chave do site do widget Turnstile
+  servico: "https://alanlisboa-whatsapp.alan-lisboa.workers.dev", // endereço do Cloudflare Worker, ex.: https://alanlisboa-whatsapp.SEU-USUARIO.workers.dev
+  chaveSite: "0x4AAAAAAG2WdJt72xe136C6", // chave do site do widget Turnstile
 };
 
 export type IdProduto = "aperto" | "madruga" | "bulb" | "eventos" | "freshpos";
