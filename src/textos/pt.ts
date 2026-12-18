@@ -62,6 +62,7 @@ export const pt = {
   contato: {
     titulo: "Conte o que você precisa",
     texto: "Escolha as opções e a mensagem sai pronta. Se preferir, escreva direto para o meu e-mail.",
+    textoComWhatsapp: "Escolha as opções e a mensagem sai pronta, para enviar por e-mail ou pelo WhatsApp. Se preferir, escreva direto para o meu e-mail.",
     quero: "Quero",
     para: "Para",
     pedidos: [

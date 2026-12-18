@@ -64,6 +64,7 @@ export const en: Textos = {
   contato: {
     titulo: "Tell me what you need",
     texto: "Pick the options and your message is ready. If you prefer, write straight to my email.",
+    textoComWhatsapp: "Pick the options and your message is ready to send by email or on WhatsApp. If you prefer, write straight to my email.",
     quero: "I want",
     para: "For",
     pedidos: [

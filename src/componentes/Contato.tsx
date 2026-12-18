@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { links, type Idioma } from "../config";
+import { links, whatsapp, type Idioma } from "../config";
 import type { Textos } from "../textos/pt";
 import Whatsapp from "./Whatsapp";
 
@@ -44,7 +44,7 @@ const Contato = ({ t, idioma, produto, limparProduto }: Props) => {
     <section id="contato" className="contato">
       <div className="contato-texto">
         <h2>{t.titulo}</h2>
-        <p>{t.texto}</p>
+        <p>{whatsapp.servico && whatsapp.chaveSite ? t.textoComWhatsapp : t.texto}</p>
         <a className="email" href={`mailto:${links.email}`}>{links.email}</a>
       </div>
       <div className="contato-painel">
