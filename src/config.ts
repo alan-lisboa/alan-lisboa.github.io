@@ -6,6 +6,12 @@ export const links = {
   x: "https://x.com/alanlisboa",
 };
 
+// Botão de WhatsApp: aparece só com os dois campos preenchidos. Ver worker/README.md.
+export const whatsapp = {
+  servico: "", // endereço do Cloudflare Worker, ex.: https://alanlisboa-whatsapp.SEU-USUARIO.workers.dev
+  chaveSite: "", // chave do site do widget Turnstile
+};
+
 export type IdProduto = "aperto" | "madruga" | "bulb" | "eventos" | "freshpos";
 
 interface Produto {

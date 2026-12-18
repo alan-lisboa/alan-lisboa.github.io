@@ -1,0 +1,11 @@
+name = "alanlisboa-whatsapp"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://alanlisboa.pro,https://www.alanlisboa.pro"
+ALLOWED_HOSTNAMES = "alanlisboa.pro,www.alanlisboa.pro"
+
+# Segredos, definidos com "npx wrangler secret put" (nunca neste arquivo):
+# TURNSTILE_SECRET  chave secreta do widget Turnstile
+# WHATSAPP_NUMBER   número com país e DDD, só dígitos

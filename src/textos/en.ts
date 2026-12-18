@@ -82,6 +82,13 @@ export const en: Textos = {
     assunto: "Let's talk",
     assuntoProduto: (produto) => `About ${produto}`,
     enviar: "Send by email",
+    whatsapp: {
+      botao: "Send on WhatsApp",
+      verificar: "First, confirm you're not a robot.",
+      abrir: "Open WhatsApp",
+      erro: "The verification didn't work.",
+      tentar: "Try again",
+    },
   },
   perfil: {
     titulo: "Software engineer, now focused on AI",

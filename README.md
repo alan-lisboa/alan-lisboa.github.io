@@ -20,6 +20,10 @@ Depois do build, faça o commit incluindo a pasta `docs`.
 
 Em `src/config.ts`, `mostrarLink` controla o botão "Conhecer" de cada produto e `fechado`, o aviso "Ainda não aberto ao público".
 
+## WhatsApp
+
+O botão "Enviar pelo WhatsApp" passa por uma verificação da Cloudflare (Turnstile) antes de abrir a conversa. Veja como ativar em `worker/README.md`.
+
 ## Páginas
 
 | | Português | Inglês |

@@ -80,6 +80,13 @@ export const pt = {
     assunto: "Vamos conversar",
     assuntoProduto: (produto: string) => `Sobre o ${produto}`,
     enviar: "Enviar por e-mail",
+    whatsapp: {
+      botao: "Enviar pelo WhatsApp",
+      verificar: "Antes, confirme que você não é um robô.",
+      abrir: "Abrir o WhatsApp",
+      erro: "Não foi possível fazer a verificação.",
+      tentar: "Tentar de novo",
+    },
   },
   perfil: {
     titulo: "Engenheiro de software, hoje com foco em IA",

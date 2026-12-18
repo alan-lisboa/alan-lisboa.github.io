@@ -1,14 +1,16 @@
 import { useState } from "react";
-import { links } from "../config";
+import { links, type Idioma } from "../config";
 import type { Textos } from "../textos/pt";
+import Whatsapp from "./Whatsapp";
 
 interface Props {
   t: Textos["contato"];
+  idioma: Idioma;
   produto: string | null;
   limparProduto: () => void;
 }
 
-const Contato = ({ t, produto, limparProduto }: Props) => {
+const Contato = ({ t, idioma, produto, limparProduto }: Props) => {
   const [pedido, setPedido] = useState(0);
   const [destino, setDestino] = useState(0);
 
@@ -49,7 +51,10 @@ const Contato = ({ t, produto, limparProduto }: Props) => {
         {grupo(t.quero, t.pedidos, pedido, setPedido)}
         {grupo(t.para, t.destinos, destino, setDestino)}
         <p className="mensagem" aria-live="polite">{mensagem}</p>
-        <a className="botao" href={mailto}>{t.enviar}</a>
+        <div className="botoes">
+          <a className="botao" href={mailto}>{t.enviar}</a>
+          <Whatsapp t={t.whatsapp} mensagem={mensagem} idioma={idioma} />
+        </div>
       </div>
     </section>
   );
